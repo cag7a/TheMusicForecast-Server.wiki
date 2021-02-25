@@ -1,0 +1,1 @@
+https://docs.microsoft.com/en-us/bingmaps/rest-services/locations/find-a-location-by-query#url-template
